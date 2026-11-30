@@ -1,0 +1,1 @@
+const o=999,t=60,c=[0,5,10,20,50],s=[0,7,30,90];function _(n){const e=String(n||"").toUpperCase();return e.length===10?`${e.slice(0,5)}-${e.slice(5)}`:e}function O(n){return`/purchases?redeem=${encodeURIComponent(_(n))}`}export{c as P,t as a,o as b,s as c,O as v};
