@@ -1,0 +1,1 @@
+import{j as s}from"./react-core-C2Wt-jzg.js";import{S as o}from"./SelectMenu-B0JugLbT.js";function m({className:t="",...e}){return s.jsx(o,{...e,className:`studio-select ${t}`.trim()})}export{m as S};

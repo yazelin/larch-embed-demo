@@ -1,0 +1,1 @@
+import{r as n}from"./react-core-C2Wt-jzg.js";let s,r;const t=new Set,c=()=>{for(const e of t)e()};function a(e){r?.(),s=e,r=e.subscribe(c),c()}const o=()=>s?.get();function i(e){return t.add(e),()=>{t.delete(e)}}function f(){return n.useSyncExternalStore(i,o,o)}export{o as a,a as p,f as u};

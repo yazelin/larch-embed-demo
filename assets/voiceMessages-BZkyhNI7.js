@@ -1,0 +1,1 @@
+const t=120,i=5242880,s=["audio/mp4;codecs=mp4a.40.2","audio/mp4","audio/webm;codecs=opus","audio/webm","audio/ogg;codecs=opus"];function u(o){const a=Math.max(0,Math.round(Number.isFinite(o)?o:0));return`${Math.floor(a/60)}:${String(a%60).padStart(2,"0")}`}export{t as V,i as a,s as b,u as f};

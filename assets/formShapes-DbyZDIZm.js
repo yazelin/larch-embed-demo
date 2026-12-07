@@ -1,0 +1,1 @@
+function e(t){return t.startsWith("builtin:")?{type:"builtin",ref:t.slice(8)}:t.startsWith("asset:")?{type:"asset",ref:t.slice(6)}:{type:"model",ref:t}}const r=(t,s)=>t==="builtin"||t==="asset"?`${t}:${s}`:s;export{r as a,e as f};
