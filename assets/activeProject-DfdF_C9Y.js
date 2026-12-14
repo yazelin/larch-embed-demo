@@ -1,0 +1,1 @@
+import{a as n}from"./react-core-jWDLO6FB.js";let s,c;const t=new Set,o=()=>{for(const e of t)e()};function u(e){c?.(),s=e,c=e.subscribe(o),o()}const r=()=>s?.get();function i(e){return t.add(e),()=>{t.delete(e)}}function f(){return n.useSyncExternalStore(i,r,r)}export{r as a,u as p,f as u};

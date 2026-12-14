@@ -1,0 +1,1 @@
+import{a as c}from"./react-core-jWDLO6FB.js";import{a}from"./liveRoom-DaoRYqEY.js";let s=null;function n(){return s||=a("/api/live/access").then(e=>e.access&&e.configured).catch(()=>(s=null,!1)),s}function f(e=!0){const[r,i]=c.useState(!1);return c.useEffect(()=>{if(!e||window.top!==window)return;let t=!0;return n().then(u=>{t&&i(u)}),()=>{t=!1}},[e]),r}export{n as l,f as u};

@@ -1,0 +1,1 @@
+import{a as t}from"./react-core-jWDLO6FB.js";import{u as a,j as u,M as r}from"./create-proxy-DNWvYpRm.js";function i(o){const e=a(()=>u(o)),{isStatic:s}=t.useContext(r);if(s){const[,n]=t.useState(o);t.useEffect(()=>e.on("change",n),[])}return e}export{i as u};

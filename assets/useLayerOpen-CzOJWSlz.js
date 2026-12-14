@@ -1,0 +1,1 @@
+import{a as o}from"./react-core-jWDLO6FB.js";function s(e){const[r,u]=o.useState(()=>typeof document<"u"&&!!document.querySelector(e));return o.useEffect(()=>{const t=()=>u(!!document.querySelector(e));t();const n=new MutationObserver(t);return n.observe(document.body,{childList:!0}),()=>n.disconnect()},[e]),r}export{s as u};

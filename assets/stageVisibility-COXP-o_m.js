@@ -1,0 +1,1 @@
+import{k as s}from"./inventoryCatalog-EQBa0Yuq.js";function n(i,t){const o=r=>s(r.visibilityCondition,t);return{...i,actors:i.actors.filter(o),props:i.props?.filter(o),texts:i.texts?.filter(o),videos:i.videos?.filter(o)}}export{n as v};
