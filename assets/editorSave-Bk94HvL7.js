@@ -1,0 +1,1 @@
+import{a}from"./react-core-jWDLO6FB.js";import{eM as s}from"./store-CCBkt86H.js";const o=4e3,c=(e,t)=>Math.max(0,Math.min(t,e+o-Date.now()));function f(e){const t=a.useRef(e);t.current=e,a.useEffect(()=>s(()=>t.current()),[])}export{c as s,f as u};

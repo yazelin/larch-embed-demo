@@ -1,0 +1,1 @@
+import{a as n}from"./react-core-jWDLO6FB.js";import{u as a,ce as s}from"./store-CCBkt86H.js";const c=n.createContext(null),r=()=>n.useContext(c),u=()=>{const e=r(),o=a(t=>t.collaborationReadOnly);return!!(e?.locked||o)},d=()=>{const e=r(),o=a(t=>t.collaborationReadOnly);return e?.locked||o&&s()?"唯讀：管理員檢視":"檢視模式"};function w(e){return a(e)}export{c as B,w as a,r as b,d as c,u};

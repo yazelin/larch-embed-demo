@@ -1,0 +1,1 @@
+function i(t){if(!t||typeof t!="object")return null;const e=t,s=n=>Array.isArray(n)&&n.length===3&&n.every(r=>typeof r=="number"&&Number.isFinite(r)&&Math.abs(r)<2e4)?[n[0],n[1],n[2]]:null,o=e.v===1?s(e.pos):null;if(!o)return null;const u=s(e.spawn);return{v:1,pos:o,yaw:typeof e.yaw=="number"&&Number.isFinite(e.yaw)?e.yaw:0,...u?{spawn:u}:{}}}export{i as r};

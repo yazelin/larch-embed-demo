@@ -1,0 +1,1 @@
+const E=300,T=10485760,_=31457280,e=60,n="/larch/bottles",o=300,s=["image/png","image/jpeg","image/webp","image/gif"];function i(t){if(!t||!Number.isFinite(t))return"";const a=Math.max(1,Math.round(t));return`${Math.floor(a/60)}:${String(a%60).padStart(2,"0")}`}export{s as B,T as a,E as b,o as c,i as d,e,_ as f,n as g};

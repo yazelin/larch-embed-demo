@@ -1,0 +1,6 @@
+import{C as l}from"./rpg-core-Ds8S2f30.js";const g=90,p=260,m={slots:{},total:0};function f(e,a,n,t){const r={};let i=0;for(const s of e){if(s.reveal!=="typewriter"||a.has(s.id))continue;const o=n(s);if(o<=0)continue;const c=Math.max(12,Math.min(400,Number(s.revealSpeed||t)||t)),u=Math.max(i,l(s.enterDelayMs))+Math.max(0,Number(s.revealDelay||0));r[s.id]={start:u,perChar:c,length:o},i=u+o*c+g}return{slots:r,total:Object.keys(r).length?Math.max(0,i-g):0}}function h(e,a,n){return a===null?0:Math.max(0,Math.min(e.length,Math.floor((n-a-e.start)/e.perChar)))}function x(e,a,n){let t=0;for(const r in e.slots)t+=h(e.slots[r],a,n);return t}function M(e){const a=[];for(const n of e){if(n.marks?.some(t=>t.type==="ruby"||t.type==="tip"||t.type==="link")){a.push(n);continue}for(const t of Array.from(n.text))a.push({...n,text:t})}return a}const b=`
+.stage-text-inner.is-typing-wait .stage-char{opacity:0}
+.stage-text-inner.is-typing .stage-char{animation:larch-stage-char ${p}ms cubic-bezier(.2,.7,.3,1) both}
+@keyframes larch-stage-char{from{opacity:0;filter:blur(3px)}to{opacity:1;filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){.stage-text-inner.is-typing .stage-char{animation-duration:1ms}}
+`;export{p as S,x as a,b,m as e,f as s,M as t};
